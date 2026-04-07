@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PortZone</title>
+  <style>
+    body { margin:0; font-family:Arial; background:#0b0f1a; color:white; }
+    header { background:#111827; padding:15px; text-align:center; font-size:26px; font-weight:bold; }
+    .container { padding:15px; }
+    h2 { margin-top:25px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:10px; }
+    .card { background:#1f2937; padding:12px; border-radius:10px; cursor:pointer; text-align:center; transition:0.2s; }
+    .card:hover { background:#374151; transform:scale(1.05); }
+    iframe { width:100%; height:400px; margin-top:20px; border:none; border-radius:10px; }
+  </style>
+</head>
+<body><header>🌀 PortZone — Seu portal de jogos</header><div class="container">  <h2>🎮 Hubs de Jogos</h2>
+  <div class="grid">
+    <div class="card" onclick="loadGame('https://poki.com')">Poki</div>
+    <div class="card" onclick="loadGame('https://ubg365.github.io')">UBG365</div>
+    <div class="card" onclick="loadGame('https://itch.io')">Itch.io</div>
+  </div>  <h2>⛏️ Construção</h2>
+  <div class="grid">
+    <div class="card" onclick="loadGame('https://eaglercraft.com')">EaglerCraft</div>
+  </div>  <h2>🌍 Mundo Aberto</h2>
+  <div class="grid">
+    <div class="card" onclick="loadGame('https://classic.minecraft.net')">Minecraft Classic</div>
+  </div>  <h2>🕹️ Emuladores</h2>
+  <div class="grid">
+    <div class="card" onclick="loadGame('https://emulatorjs.org')">EmulatorJS</div>
+    <div class="card" onclick="loadGame('https://retrogames.cc')">RetroGames</div>
+  </div>  <h2>🔥 Extras</h2>
+  <div class="grid">
+    <div class="card" onclick="loadGame('https://krunker.io')">Krunker</div>
+    <div class="card" onclick="loadGame('https://shellshock.io')">Shell Shockers</div>
+  </div>  <iframe id="gameFrame"></iframe></div><script>
+  function loadGame(url) {
+    document.getElementById('gameFrame').src = url;
+  }
+</script></body>
+</html>
+
+
